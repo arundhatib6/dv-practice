@@ -1,4 +1,0 @@
-echo "obj_dir/" > .gitignore        # keep Verilator's build folder out of the repo
-git add .
-git commit -m "Seq detector 1011: Moore FSM RTL + TB, 3 overlapping detections verified"
-git push
